@@ -18,10 +18,10 @@ export default function ContatoScreen() {
 
       <TouchableOpacity
         style={styles.item}
-        onPress={() => Linking.openURL('https://github.com')}
+        onPress={() => Linking.openURL('https://github.com/arthurmorais0227/projeto_du')}
       >
         <Ionicons name="logo-github" size={22} color="#b5dafe" />
-        <Text style={styles.itemText}>github.com/seu-usuario</Text>
+        <Text style={styles.itemText}>github.com/arthurmorais0227/projeto_du</Text>
       </TouchableOpacity>
 
       <TouchableOpacity
